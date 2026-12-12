@@ -19,14 +19,12 @@ h1{
 
 .card button{
     width:70%;
-    padding:5px;
+    padding:10px;
     margin-bottom: 15px;
-    margin-top:30px;
-    margin-left:15px;
 
 }
 .card button:hover{
-    background-color:blue;
+    background-color:cadetblue;
     color:white;
     cursor:pointer;
 }
