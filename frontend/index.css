@@ -49,3 +49,97 @@ body{
     color:white;
     cursor:pointer;
 }
+
+
+
+.edit-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 15px auto;
+    width: 280px;
+    gap: 15px;
+}
+
+#edit-section {
+    text-align: center;
+    width: 100%;
+}
+
+#edit-section input,
+#edit-section select {
+    padding: 8px;
+    margin: 5px;
+}
+
+.edit-buttons {
+    margin-top: 10px;
+}
+
+.edit-container button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: white;
+    color: black;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+    position: relative;
+}
+
+.popup-content img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.close-btn {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+// Card themes
+
+/* Male Theme */
+
+/* Male Theme */
+.card.male {
+    background: linear-gradient(135deg, #2196F3, #1565C0) !important;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 25px rgba(33, 150, 243, 0.4);
+}
+.card.male {
+    background: lightskyblue !important;
+}
+/* Female Theme */
+.card.female {
+    background: linear-gradient(135deg, #fbc2eb, #a18cd1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 25px rgba(200, 100, 180, 0.3);
+    backdrop-filter: blur(12px);
+}

@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
+
     <div class="navbar">
         <a href="/"target="_blank">Home</a>
         <a href="ask-gemini.html">Ask Gemini</a>
@@ -15,13 +16,68 @@
         <a href="quip-posts.html">quip-posts</a>
         <a href="manage-users.html">manage-users</a>
     </div>
+
+
     <div class="card">
         <img src="john.png.png" alt="User image" id="user-image">
         <h3 id="user-name"> John Doe</h3>
         <p id="user-gender">Male</p>
+         <p id="user-count">User 1 of 4</p>
         <button onclick="toggleUser()"> Toggle user</button><br>
         <button onclick="randomUser()"> Random user</button>
     </div>
+
+
+
+<div class="edit-container">
+
+    <button onclick="editUser()">Edit User</button>
+
+    <div id="edit-section" style="display:none;">
+        <h3>Edit Profile</h3>
+
+        <input type="text" id="edit-name" placeholder="Enter name">
+        <input type="text" id="edit-age" placeholder="Enter age">
+        <input type="text" id="edit-email" placeholder="Enter email">
+        <input type="text" id="edit-location" placeholder="Enter location">
+        <input type="text" id="edit-occupation" placeholder="Enter occupation">
+
+        <select id="edit-gender">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+
+        <div class="edit-buttons">
+            <button onclick="saveUser()">Save Changes</button>
+            <button onclick="cancelEdit()">Cancel</button>
+        </div>
+    </div>
+
+</div>
+
+
+
+<button onclick="viewFullProfile()">View Full Profile</button>
+
+<div id="profile-popup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn" onclick="closeProfile()">&times;</span>
+
+        <h2>Full Profile</h2>
+
+        <img id="full-image" width="100">
+
+        <h3 id="full-name"></h3>
+        <p id="full-gender"></p>
+        <p id="full-age"></p>
+        <p id="full-email"></p>
+        <p id="full-location"></p>
+        <p id="full-occupation"></p>
+
+        <button onclick="closeProfile()">Close</button>
+    </div>
+</div>
+
 
     <script src="index.js"></script>
 </body>
